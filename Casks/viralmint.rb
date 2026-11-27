@@ -1,6 +1,6 @@
 cask "viralmint" do
-  version "2026.11.20.1"
-  sha256 "b49f1935ec3c56cb0a062094a36dbe0c1458f79bf6ca86b045dd6054a35179dd"
+  version "2026.11.27"
+  sha256 "f8e24c9f735bc8a04aaaa0c6858035bb17410acddc427bd0a0d401f920d3a38d"
 
   url "https://github.com/tony158/viralmint-releases/releases/download/v#{version}/ViralMint-mac.dmg"
   name "ViralMint"
